@@ -1,7 +1,7 @@
 Download this all file and just connect your database it will working.
 this website is created with php,css bootstrape,javascript and html
 
-Future
+Features
 
 1.Add product page
 2.delete added product
